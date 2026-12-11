@@ -1,0 +1,14 @@
+# MATLAB 自动保存与临时文件
+*.asv
+*.m~
+*.autosave
+slprj/
+*.slxc
+
+# 调试前的旧版本备份，不入库
+bak_原始备份/
+
+# 系统垃圾
+.DS_Store
+Thumbs.db
+desktop.ini
